@@ -5,6 +5,7 @@
 import 'package:flutter/material.dart';
 import 'package:widget_app/config/menu/menu_items.dart';
 
+/// Pantalla inicial de la app: presenta el menú de ejemplos.
 class HomeScreen extends StatelessWidget {
   const HomeScreen({super.key});
 
@@ -19,16 +20,19 @@ class HomeScreen extends StatelessWidget {
   }
 }
 
+// Widget privado porque solo se usa para construir esta pantalla.
 class _HomeView extends StatelessWidget {
   const _HomeView();
 
   
   @override
   Widget build(BuildContext context) {
+    // builder crea las filas bajo demanda, en lugar de construir toda la lista.
     return ListView.builder(
 
       itemCount: appMenuItems.length,
       itemBuilder: (context, index){
+        // Cada índice selecciona los datos de una opción del menú.
         final menuItem = appMenuItems[index];
 
         return _CustomListTile(menuItem: menuItem);
@@ -47,6 +51,7 @@ class _CustomListTile extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
 
+    // Lee la paleta del tema más cercano para mantener los colores consistentes.
     final colors = Theme.of(context).colorScheme;
 
 
@@ -56,7 +61,7 @@ class _CustomListTile extends StatelessWidget {
       title: Text(menuItem.title),
       subtitle: Text(menuItem.subTitle),
       onTap: () {
-        // TODO: navegacion;
+        // Aquí se conectará la navegación usando menuItem.link.
       },
     );
   }

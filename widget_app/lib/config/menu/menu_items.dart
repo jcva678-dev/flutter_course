@@ -2,6 +2,7 @@
 
 import 'package:flutter/material.dart';
 
+/// Datos que necesita la interfaz para representar una opción del menú.
 class MenuItem{  
 
   final String title;
@@ -9,6 +10,7 @@ class MenuItem{
   final String link;
   final IconData icon;
 
+  // Al ser inmutable, puede crearse como constante junto con la lista del menú.
   const MenuItem({
     required this.title,
     required this.subTitle,
@@ -20,6 +22,7 @@ class MenuItem{
 
 }
 
+// Lista de opciones disponible para que la pantalla construya sus filas.
 const appMenuItems = <MenuItem>[
     MenuItem(
       title: 'Botones',
