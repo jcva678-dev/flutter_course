@@ -4,6 +4,8 @@ import 'package:go_router/go_router.dart';
 
 /// Pantalla inicial de la app: presenta el menú de ejemplos.
 class HomeScreen extends StatelessWidget {
+
+  static const String name = 'home_screen';
   const HomeScreen({super.key});
 
   @override
@@ -60,6 +62,8 @@ class _CustomListTile extends StatelessWidget {
         //Navigator.pushNamed(context, menuItem.link);
         // Opcion3
         context.push(menuItem.link);
+        // Opcion4
+        // context.pushNamed(name)
       },
     );
   }
