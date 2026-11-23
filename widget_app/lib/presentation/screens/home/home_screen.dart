@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:widget_app/config/menu/menu_items.dart';
-import 'package:widget_app/presentation/screens/buttons/buttons_screen.dart';
+import 'package:go_router/go_router.dart';
 
 /// Pantalla inicial de la app: presenta el menú de ejemplos.
 class HomeScreen extends StatelessWidget {
@@ -50,12 +50,16 @@ class _CustomListTile extends StatelessWidget {
       title: Text(menuItem.title),
       subtitle: Text(menuItem.subTitle),
       onTap: () {
+        // Opcion1
         // Navigator.of(context).push(
         //   MaterialPageRoute<void>(
         //     builder: (context) => 
         //     const ButtonsScreen()),
         // );
-        Navigator.pushNamed(context, menuItem.link);
+        // Opcion2
+        //Navigator.pushNamed(context, menuItem.link);
+        // Opcion3
+        context.push(menuItem.link);
       },
     );
   }
