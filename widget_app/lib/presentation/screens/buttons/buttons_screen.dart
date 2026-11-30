@@ -32,7 +32,7 @@ class _ButtonsView extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final color_scheme = Theme.of(context).colorScheme;
+    final colorScheme = Theme.of(context).colorScheme;
     return SizedBox(
       width: double.infinity,
       child: Padding(
@@ -91,7 +91,7 @@ class _ButtonsView extends StatelessWidget {
               onPressed: (){},
               icon: const Icon(Icons.account_tree_rounded),
               style: ButtonStyle(
-                backgroundColor: WidgetStatePropertyAll(color_scheme.primary)
+                backgroundColor: WidgetStatePropertyAll(colorScheme.primary)
               )
             )
           ],
