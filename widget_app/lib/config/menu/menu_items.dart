@@ -42,4 +42,9 @@ const appMenuItems = <MenuItem>[
       link: "/progress",
       icon: Icons.refresh_rounded
     ),
+    MenuItem(
+      title: 'Snackbars y diàlogos', 
+      subTitle: 'Generales y controlados', 
+      link: '/snackbar_screen', 
+      icon: Icons.info_outlined)
   ];

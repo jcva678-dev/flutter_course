@@ -14,6 +14,7 @@ class MainApp extends StatelessWidget {
   Widget build(BuildContext context) {
     // MaterialApp centraliza el tema y la pantalla inicial de la app.
     return MaterialApp.router(
+      title: 'Flutter widgets',
       routerConfig: appRouter,
       debugShowCheckedModeBanner: false,
       // El tema se comparte con los widgets descendientes mediante Theme.of.
